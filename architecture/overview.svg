@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">BrightKids high-level architecture</title>
+  <desc id="desc">Flutter connects directly to Firebase Authentication and Cloud Firestore. It also sends HTTP and JSON requests to a Python Flask backend, which calls OpenAI Chat Completions and contains Firestore-backed progress functionality. This is a source-based component overview, not a verified deployment diagram.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#56617a" stroke-width="1.7" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="1440" height="900" rx="28" fill="#f7f9fc"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="70" y="59" width="7" height="68" rx="3.5" fill="#6b4de6"/>
+    <text x="97" y="88" font-size="34" font-weight="700" fill="#18233d">BrightKids</text>
+    <text x="97" y="122" font-size="20" fill="#59657c">High-level application architecture</text>
+    <text x="70" y="196" font-size="14" font-weight="700" letter-spacing="2" fill="#67758e">MOBILE EXPERIENCE</text>
+    <text x="555" y="196" font-size="14" font-weight="700" letter-spacing="2" fill="#67758e">APPLICATION SERVICES</text>
+    <text x="1040" y="196" font-size="14" font-weight="700" letter-spacing="2" fill="#67758e">GENERATION SERVICE</text>
+    <rect x="70" y="240" width="330" height="280" rx="20" fill="#ffffff" stroke="#d9deeb" stroke-width="2"/>
+    <rect x="70" y="240" width="330" height="8" rx="4" fill="#6b4de6"/>
+    <text x="101" y="298" font-size="26" font-weight="700" fill="#2f2457">Flutter + Dart</text>
+    <text x="101" y="346" font-size="19" fill="#526078">Welcome and account screens</text>
+    <text x="101" y="381" font-size="19" fill="#526078">Profiles and theme selection</text>
+    <text x="101" y="416" font-size="19" fill="#526078">Story dialogue and quizzes</text>
+    <text x="101" y="451" font-size="19" fill="#526078">Answer feedback and media</text>
+    <rect x="555" y="240" width="330" height="280" rx="20" fill="#ffffff" stroke="#d9deeb" stroke-width="2"/>
+    <rect x="555" y="240" width="330" height="8" rx="4" fill="#139797"/>
+    <text x="586" y="298" font-size="26" font-weight="700" fill="#145a60">Python + Flask</text>
+    <text x="586" y="346" font-size="19" fill="#526078">Story and quiz API</text>
+    <text x="586" y="381" font-size="19" fill="#526078">Structured JSON responses</text>
+    <text x="586" y="416" font-size="19" fill="#526078">OpenAI integration</text>
+    <text x="586" y="451" font-size="19" fill="#526078">Backend progress support</text>
+    <rect x="1040" y="240" width="330" height="280" rx="20" fill="#ffffff" stroke="#d9deeb" stroke-width="2"/>
+    <rect x="1040" y="240" width="330" height="8" rx="4" fill="#6b4de6"/>
+    <text x="1071" y="298" font-size="26" font-weight="700" fill="#2f2457">OpenAI API</text>
+    <text x="1071" y="346" font-size="19" fill="#526078">Chat Completions</text>
+    <text x="1071" y="381" font-size="19" fill="#526078">Educational story dialogue</text>
+    <text x="1071" y="416" font-size="19" fill="#526078">Accompanying quiz content</text>
+    <text x="1071" y="451" font-size="19" fill="#526078">Theme and behavior context</text>
+    <g fill="none" stroke="#56617a" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M410 380 H542"/>
+      <path d="M895 380 H1027"/>
+      <path d="M180 531 V650"/>
+      <path d="M330 531 V604 H620 V650"/>
+      <path d="M780 531 V650"/>
+    </g>
+    <text x="477" y="353" text-anchor="middle" font-size="16" fill="#526078">HTTP / JSON</text>
+    <text x="962" y="353" text-anchor="middle" font-size="16" fill="#526078">Generation</text>
+    <text x="85" y="577" font-size="16" fill="#526078">Firebase SDK</text>
+    <text x="385" y="587" font-size="16" fill="#526078">Profiles and preferences</text>
+    <text x="805" y="591" font-size="16" fill="#526078">Progress</text>
+    <rect x="70" y="665" width="330" height="125" rx="18" fill="#eaf7f7" stroke="#c6e5e5" stroke-width="2"/>
+    <text x="99" y="711" font-size="23" font-weight="700" fill="#145a60">Firebase Authentication</text>
+    <text x="99" y="751" font-size="18" fill="#42676d">Email and password access</text>
+    <rect x="555" y="665" width="330" height="125" rx="18" fill="#eaf7f7" stroke="#c6e5e5" stroke-width="2"/>
+    <text x="584" y="711" font-size="23" font-weight="700" fill="#145a60">Cloud Firestore</text>
+    <text x="584" y="751" font-size="18" fill="#42676d">Profiles, preferences, progress</text>
+    <text x="1040" y="702" font-size="16" font-weight="700" fill="#526078">SCOPE</text>
+    <text x="1040" y="735" font-size="17" fill="#67758e">Components present in source</text>
+    <text x="1040" y="765" font-size="17" fill="#67758e">Live deployment not revalidated</text>
+    <path d="M70 837 H1370" stroke="#d9deeb" stroke-width="1"/>
+    <text x="70" y="869" font-size="15" fill="#67758e">Collaborative educational mobile application</text>
+    <text x="1370" y="869" text-anchor="end" font-size="15" fill="#67758e">Portfolio component overview</text>
+  </g>
+</svg>
